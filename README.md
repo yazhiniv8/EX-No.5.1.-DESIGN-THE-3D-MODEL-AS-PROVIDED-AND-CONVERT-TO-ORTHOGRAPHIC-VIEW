@@ -34,8 +34,12 @@ Switch to drawing mode from design mode
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+## SKETCH:
+<img width="701" height="590" alt="Screenshot 2026-12-04 133032" src="https://github.com/user-attachments/assets/2e28a6e6-3b0e-45a3-a78d-cd4bfcbb7c5d" />
+
 
 ## OUTPUT
+<img width="997" height="705" alt="Screenshot 2026-12-04 133310" src="https://github.com/user-attachments/assets/7af8ed17-c750-46f3-b9c4-2bba5663cb88" />
 
 
 ## RESULT:
