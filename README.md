@@ -35,6 +35,9 @@ Switch to drawing mode from design mode
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 ## SKETCH:
+<img width="750" height="758" alt="Screenshot 2026-12-04 154104" src="https://github.com/user-attachments/assets/a123b5e5-c1e4-4085-8273-259f53b3e7c3" />
+<img width="737" height="752" alt="Screenshot 2026-12-04 154116" src="https://github.com/user-attachments/assets/b9842401-4d70-45bd-97a1-fd80740ce999" />
+
 <img width="701" height="590" alt="Screenshot 2026-12-04 133032" src="https://github.com/user-attachments/assets/2e28a6e6-3b0e-45a3-a78d-cd4bfcbb7c5d" />
 
 
